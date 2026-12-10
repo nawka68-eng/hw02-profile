@@ -3,6 +3,7 @@ const firstName = "Natia";
 let age = 39;
 let sessionsDone = 2;
 // add your variables here
+const lastName = "buadze";
 sessionsDone = sessionsDone + 1;
 console.log(sessionsDone);
 let isStudent = true;
