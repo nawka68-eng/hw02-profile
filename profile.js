@@ -6,7 +6,7 @@ let sessionsDone = 2;
 const lastName = "Buadze";
 sessionsDone = sessionsDone + 1;
 console.log(sessionsDone);
-let isStudent = true;
+const isStudent = true;
 console.log(`Hi, I am ${firstName}.`);
 console.log(typeof firstName);
 console.log(typeof age);
